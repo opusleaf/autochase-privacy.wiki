@@ -77,7 +77,7 @@ Under GDPR and similar laws, you may have the right to:
 - **Object** – Object to processing based on legitimate interests
 - **Withdraw consent** – Where processing is based on consent
 
-To exercise these rights, contact us at [Your email address]. You may also lodge a complaint with your local data protection authority.
+To exercise these rights, contact us at info@opusleaf.com. You may also lodge a complaint with your local data protection authority.
 
 ## Data Sharing
 
